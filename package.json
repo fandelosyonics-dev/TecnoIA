@@ -1,0 +1,8 @@
+{
+  "name": "tecnoia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chat web de TecnoIA con API compatible con OpenAI",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
