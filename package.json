@@ -1,1 +1,14 @@
-ewogICJuYW1lIjogInRlY25vaWEiLAogICJ2ZXJzaW9uIjogIjEuMS4wIiwKICAicHJpdmF0ZSI6IHRydWUsCiAgImRlc2NyaXB0aW9uIjogIkNoYXQgd2ViIHkgYm90IGRlIERpc2NvcmQgVGVjbm9JQSBjb24gR2VtaW5pIiwKICAic2NyaXB0cyI6IHsKICAgICJzdGFydCI6ICJub2RlIHNlcnZlci5qcyIsCiAgICAic3RhcnQ6Ym90IjogIm5vZGUgYm90LmpzIgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJkaXNjb3JkLmpzIjogIl4xNC4wLjAiCiAgfSwKICAiZW5naW5lcyI6IHsgIm5vZGUiOiAiPj0xOCIgfQp9Cg==
+{
+  "name": "tecnoia",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Chat web y bot de Discord TecnoIA con Gemini",
+  "scripts": {
+    "start": "node server.js",
+    "start:bot": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  },
+  "engines": { "node": ">=18" }
+}
