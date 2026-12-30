@@ -5,7 +5,8 @@ const {
   GatewayIntentBits,
   PermissionFlagsBits,
   SlashCommandBuilder,
-  ChannelType
+  ChannelType,
+  ActivityType
 } = require('discord.js');
 
 const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
@@ -116,6 +117,7 @@ async function askGemini(question) {
 }
 
 client.once('ready', async () => {
+  client.user.setPresence({ status: 'dnd', activities: [{ name: 'Leyendo Todo Lo Que Me Escriben', type: ActivityType.Custom }] });
   console.log(`TecnoIA conectada como ${client.user.tag}`);
   for (const guild of client.guilds.cache.values()) {
     try { await registerCommand(guild); }
