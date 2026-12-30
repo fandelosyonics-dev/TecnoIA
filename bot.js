@@ -1,1 +1,173 @@
-Y29uc3QgZnMgPSByZXF1aXJlKCdub2RlOmZzL3Byb21pc2VzJyk7CmNvbnN0IHBhdGggPSByZXF1aXJlKCdub2RlOnBhdGgnKTsKY29uc3QgewogIENsaWVudCwKICBHYXRld2F5SW50ZW50Qml0cywKICBQZXJtaXNzaW9uRmxhZ3NCaXRzLAogIFNsYXNoQ29tbWFuZEJ1aWxkZXIsCiAgQ2hhbm5lbFR5cGUKfSA9IHJlcXVpcmUoJ2Rpc2NvcmQuanMnKTsKCmNvbnN0IHRva2VuID0gcHJvY2Vzcy5lbnYuRElTQ09SRF9UT0tFTiB8fCBwcm9jZXNzLmVudi5CT1RfVE9LRU4gfHwgcHJvY2Vzcy5lbnYuVE9LRU47CmNvbnN0IGdlbWluaUtleSA9IHByb2Nlc3MuZW52LkdFTUlOSV9BUElfS0VZOwpjb25zdCBtb2RlbCA9IHByb2Nlc3MuZW52LkdFTUlOSV9NT0RFTCB8fCAnZ2VtaW5pLTMuNS1mbGFzaC1saXRlJzsKY29uc3QgZGF0YURpciA9IHByb2Nlc3MuZW52LkRBVEFfRElSIHx8IHBhdGguam9pbihfX2Rpcm5hbWUsICdkYXRhJyk7CmNvbnN0IGNvbmZpZ1BhdGggPSBwYXRoLmpvaW4oZGF0YURpciwgJ2NoYW5uZWwtY29uZmlnLmpzb24nKTsKCmlmICghdG9rZW4pIHsKICBjb25zb2xlLmVycm9yKCdGYWx0YSBlbCB0b2tlbiBkZSBEaXNjb3JkLiBEZWZpbmUgRElTQ09SRF9UT0tFTiwgQk9UX1RPS0VOIG8gVE9LRU4gZW4gZWwgcGFuZWwgZGVsIGhvc3RpbmcuJyk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9Cgpjb25zdCBjb21tYW5kID0gbmV3IFNsYXNoQ29tbWFuZEJ1aWxkZXIoKQogIC5zZXROYW1lKCdjaGFubmVsJykKICAuc2V0RGVzY3JpcHRpb24oJ0VsaWdlIGVsIGNhbmFsIGRvbmRlIFRlY25vSUEgcmVzcG9uZGVyw6EgZW4gZXN0ZSBzZXJ2aWRvci4nKQogIC5zZXREZWZhdWx0TWVtYmVyUGVybWlzc2lvbnMoUGVybWlzc2lvbkZsYWdzQml0cy5NYW5hZ2VHdWlsZCkKICAuYWRkQ2hhbm5lbE9wdGlvbihvcHRpb24gPT4gb3B0aW9uCiAgICAuc2V0TmFtZSgnY2FuYWwnKQogICAgLnNldERlc2NyaXB0aW9uKCdDYW5hbCBkZSB0ZXh0byBwYXJhIGxhcyByZXNwdWVzdGFzIGRlIFRlY25vSUEnKQogICAgLmFkZENoYW5uZWxUeXBlcyhDaGFubmVsVHlwZS5HdWlsZFRleHQsIENoYW5uZWxUeXBlLkd1aWxkQW5ub3VuY2VtZW50KQogICAgLnNldFJlcXVpcmVkKHRydWUpKTsKCmNvbnN0IGNsaWVudCA9IG5ldyBDbGllbnQoewogIGludGVudHM6IFtHYXRld2F5SW50ZW50Qml0cy5HdWlsZHMsIEdhdGV3YXlJbnRlbnRCaXRzLkd1aWxkTWVzc2FnZXMsIEdhdGV3YXlJbnRlbnRCaXRzLk1lc3NhZ2VDb250ZW50XQp9KTsKCmxldCBjaGFubmVsQnlHdWlsZCA9IHt9OwpsZXQgc2F2ZVF1ZXVlID0gUHJvbWlzZS5yZXNvbHZlKCk7Cgphc3luYyBmdW5jdGlvbiBsb2FkQ29uZmlnKCkgewogIGF3YWl0IGZzLm1rZGlyKGRhdGFEaXIsIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogIHRyeSB7CiAgICBjb25zdCBwYXJzZWQgPSBKU09OLnBhcnNlKGF3YWl0IGZzLnJlYWRGaWxlKGNvbmZpZ1BhdGgsICd1dGY4JykpOwogICAgY2hhbm5lbEJ5R3VpbGQgPSBwYXJzZWQgJiYgdHlwZW9mIHBhcnNlZCA9PT0gJ29iamVjdCcgJiYgIUFycmF5LmlzQXJyYXkocGFyc2VkKSA/IHBhcnNlZCA6IHt9OwogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBpZiAoZXJyb3IuY29kZSAhPT0gJ0VOT0VOVCcpIHRocm93IGVycm9yOwogICAgY2hhbm5lbEJ5R3VpbGQgPSB7fTsKICB9Cn0KCmZ1bmN0aW9uIHBlcnNpc3RDb25maWcoKSB7CiAgc2F2ZVF1ZXVlID0gc2F2ZVF1ZXVlLnRoZW4oYXN5bmMgKCkgPT4gewogICAgYXdhaXQgZnMubWtkaXIoZGF0YURpciwgeyByZWN1cnNpdmU6IHRydWUgfSk7CiAgICBjb25zdCB0ZW1wID0gYCR7Y29uZmlnUGF0aH0udG1wYDsKICAgIGF3YWl0IGZzLndyaXRlRmlsZSh0ZW1wLCBKU09OLnN0cmluZ2lmeShjaGFubmVsQnlHdWlsZCwgbnVsbCwgMiksIHsgbW9kZTogMG82MDAgfSk7CiAgICBhd2FpdCBmcy5yZW5hbWUodGVtcCwgY29uZmlnUGF0aCk7CiAgfSk7CiAgcmV0dXJuIHNhdmVRdWV1ZTsKfQoKYXN5bmMgZnVuY3Rpb24gcmVnaXN0ZXJDb21tYW5kKGd1aWxkKSB7CiAgY29uc3QgY29tbWFuZHMgPSBhd2FpdCBndWlsZC5jb21tYW5kcy5mZXRjaCgpOwogIGNvbnN0IGV4aXN0aW5nID0gY29tbWFuZHMuZmluZChpdGVtID0+IGl0ZW0ubmFtZSA9PT0gY29tbWFuZC5uYW1lKTsKICBpZiAoZXhpc3RpbmcpIGF3YWl0IGV4aXN0aW5nLmVkaXQoY29tbWFuZC50b0pTT04oKSk7CiAgZWxzZSBhd2FpdCBndWlsZC5jb21tYW5kcy5jcmVhdGUoY29tbWFuZC50b0pTT04oKSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIHNlbmRMb25nTWVzc2FnZShjaGFubmVsLCB0ZXh0KSB7CiAgY29uc3QgbGltaXQgPSAxOTAwOwogIGxldCByZW1haW5pbmcgPSBTdHJpbmcodGV4dCB8fCAnJykudHJpbSgpOwogIGlmICghcmVtYWluaW5nKSByZXR1cm47CiAgd2hpbGUgKHJlbWFpbmluZy5sZW5ndGggPiBsaW1pdCkgewogICAgbGV0IHNwbGl0QXQgPSByZW1haW5pbmcubGFzdEluZGV4T2YoJ1xuJywgbGltaXQpOwogICAgaWYgKHNwbGl0QXQgPCBNYXRoLmZsb29yKGxpbWl0ICogMC41NSkpIHNwbGl0QXQgPSByZW1haW5pbmcubGFzdEluZGV4T2YoJyAnLCBsaW1pdCk7CiAgICBpZiAoc3BsaXRBdCA8IE1hdGguZmxvb3IobGltaXQgKiAwLjU1KSkgc3BsaXRBdCA9IGxpbWl0OwogICAgYXdhaXQgY2hhbm5lbC5zZW5kKHsgY29udGVudDogcmVtYWluaW5nLnNsaWNlKDAsIHNwbGl0QXQpIH0pOwogICAgcmVtYWluaW5nID0gcmVtYWluaW5nLnNsaWNlKHNwbGl0QXQpLnRyaW1TdGFydCgpOwogIH0KICBpZiAocmVtYWluaW5nKSBhd2FpdCBjaGFubmVsLnNlbmQoeyBjb250ZW50OiByZW1haW5pbmcgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGFza0dlbWluaShxdWVzdGlvbikgewogIGlmICghZ2VtaW5pS2V5KSB0aHJvdyBuZXcgRXJyb3IoJ0VsIGJvdCBlc3TDoSBlbiBsw61uZWEsIHBlcm8gZmFsdGEgbGEgdmFyaWFibGUgR0VNSU5JX0FQSV9LRVkgcGFyYSByZXNwb25kZXIgY29uIElBLicpOwogIGNvbnN0IG5lZWRzU2VhcmNoID0gL1xiKGJ1c2NhfGJ1c2Nhcnxiw7pzY2FtZXxlbmN1ZW50cmF8Y2FuYWwoPzplcyk/fHlvdXR1YmV8eW91dHViZXJzP3xmdWVudGVzP3xlbmxhY2VzP3xob3l8YWN0dWFsfGFjdHVhbGlkYWR8cmVjaWVudGV8w7psdGltW29hXXM/fG5vdGljaWFzfHByZWNpb3xjbGltYXx0aWVtcG8gcmVhbHxxdWnDqW4gZXN8cXXDqSBwYXPDsylcYi9pLnRlc3QocXVlc3Rpb24pOwogIGNvbnN0IHBheWxvYWQgPSB7CiAgICBzeXN0ZW1faW5zdHJ1Y3Rpb246IHsgcGFydHM6IFt7IHRleHQ6IFsKICAgICAgJ0VyZXMgVGVjbm9JQSwgdW5hIGFzaXN0ZW50ZSBnZW5lcmFsLCBwcm9mZXNpb25hbCwgYW1hYmxlLCBwYWNpZW50ZSB5IHJlc29sdXRpdmEuIEF5dWRhcyBjb24gcHJlZ3VudGFzIGRlIGN1YWxxdWllciB0ZW1hLicsCiAgICAgICdSZXNwb25kZSBlbiBlbCBpZGlvbWEgZGUgbGEgcGVyc29uYS4gU8OpIGNsYXJhLCBlc3BlY8OtZmljYSB5IGRpcmVjdGE7IG9yZ2FuaXphIGVuIGxpc3RhcyBvIHBhc29zIGN1YW5kbyBheXVkZW4uJywKICAgICAgJ1NpIHRlIHBpZGVuIGNhbmFsZXMsIGJ1c2NhIG9wY2lvbmVzIHJlYWxlcywgZW5sYXphIHNvbG8gZnVlbnRlcyBlbmNvbnRyYWRhcyB5IGV4cGxpY2EgcG9yIHF1w6kgc29uIHJlbGV2YW50ZXMuIE5vIGludmVudGVzIG5vbWJyZXMsIGhlY2hvcyBuaSBlbmxhY2VzLicsCiAgICAgICdQYXJhIGRhdG9zIGFjdHVhbGVzIHVzYSBiw7pzcXVlZGEgd2ViIGN1YW5kbyBlc3TDqSBkaXNwb25pYmxlLiBSZWNvbm9jZSBpbmNlcnRpZHVtYnJlIHkgZGlzdGluZ3VlIGhlY2hvcyBkZSByZWNvbWVuZGFjaW9uZXMuJywKICAgICAgJ05vIGFmaXJtZXMgaGFiZXIgaGVjaG8gYWNjaW9uZXMgcXVlIG5vIHJlYWxpemFzdGUuJwogICAgXS5qb2luKCcgJykgfV0gfSwKICAgIGNvbnRlbnRzOiBbeyByb2xlOiAndXNlcicsIHBhcnRzOiBbeyB0ZXh0OiBxdWVzdGlvbi5zbGljZSgwLCA4MDAwKSB9XSB9XSwKICAgIGdlbmVyYXRpb25Db25maWc6IHsgdGVtcGVyYXR1cmU6IDAuNCwgbWF4T3V0cHV0VG9rZW5zOiAzNTAwIH0KICB9OwogIGlmIChuZWVkc1NlYXJjaCkgcGF5bG9hZC50b29scyA9IFt7IGdvb2dsZV9zZWFyY2g6IHt9IH1dOwogIGNvbnN0IHJlc3BvbnNlID0gYXdhaXQgZmV0Y2goYGh0dHBzOi8vZ2VuZXJhdGl2ZWxhbmd1YWdlLmdvb2dsZWFwaXMuY29tL3YxYmV0YS9tb2RlbHMvJHtlbmNvZGVVUklDb21wb25lbnQobW9kZWwpfTpnZW5lcmF0ZUNvbnRlbnRgLCB7CiAgICBtZXRob2Q6ICdQT1NUJywKICAgIGhlYWRlcnM6IHsgJ3gtZ29vZy1hcGkta2V5JzogZ2VtaW5pS2V5LCAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0sCiAgICBib2R5OiBKU09OLnN0cmluZ2lmeShwYXlsb2FkKQogIH0pOwogIGNvbnN0IGRhdGEgPSBhd2FpdCByZXNwb25zZS5qc29uKCkuY2F0Y2goKCkgPT4gKHt9KSk7CiAgaWYgKCFyZXNwb25zZS5vaykgewogICAgaWYgKHJlc3BvbnNlLnN0YXR1cyA9PT0gNDI5KSB0aHJvdyBuZXcgRXJyb3IoJ0xhIGN1b3RhIGRlIEdlbWluaSBlc3TDoSBhZ290YWRhIHBvciBhaG9yYS4nKTsKICAgIGlmIChyZXNwb25zZS5zdGF0dXMgPT09IDQwMSB8fCByZXNwb25zZS5zdGF0dXMgPT09IDQwMykgdGhyb3cgbmV3IEVycm9yKCdMYSBjbGF2ZSBkZSBHZW1pbmkgbm8gdGllbmUgYWNjZXNvLiBSZXZpc2EgbGEgdmFyaWFibGUgR0VNSU5JX0FQSV9LRVkuJyk7CiAgICB0aHJvdyBuZXcgRXJyb3IoJ0dlbWluaSBubyBlc3TDoSBkaXNwb25pYmxlIGVuIGVzdGUgbW9tZW50by4nKTsKICB9CiAgY29uc3QgY2FuZGlkYXRlID0gZGF0YS5jYW5kaWRhdGVzPy5bMF07CiAgY29uc3QgYW5zd2VyID0gKGNhbmRpZGF0ZT8uY29udGVudD8ucGFydHMgfHwgW10pLm1hcChwYXJ0ID0+IHBhcnQudGV4dCB8fCAnJykuam9pbignJykudHJpbSgpOwogIGlmICghYW5zd2VyKSB0aHJvdyBuZXcgRXJyb3IoJ0dlbWluaSBubyBkZXZvbHZpw7MgdW5hIHJlc3B1ZXN0YS4gSW50w6ludGFsbyBkZSBudWV2by4nKTsKICBjb25zdCBsaW5rcyA9IChjYW5kaWRhdGU/Lmdyb3VuZGluZ01ldGFkYXRhPy5ncm91bmRpbmdDaHVua3MgfHwgW10pCiAgICAubWFwKGNodW5rID0+IGNodW5rLndlYikKICAgIC5maWx0ZXIod2ViID0+IHdlYj8udXJpICYmIC9eaHR0cHM6XC9cLy9pLnRlc3Qod2ViLnVyaSkpCiAgICAubWFwKHdlYiA9PiBg4oCiIFske1N0cmluZyh3ZWIudGl0bGUgfHwgd2ViLnVyaSkucmVwbGFjZSgvW1xbXF1dL2csICcnKX1dKCR7d2ViLnVyaX0pYCk7CiAgY29uc3QgdW5pcXVlTGlua3MgPSBbLi4ubmV3IFNldChsaW5rcyldLnNsaWNlKDAsIDUpOwogIHJldHVybiB1bmlxdWVMaW5rcy5sZW5ndGggPyBgJHthbnN3ZXJ9XG5cbkZ1ZW50ZXM6XG4ke3VuaXF1ZUxpbmtzLmpvaW4oJ1xuJyl9YCA6IGFuc3dlcjsKfQoKY2xpZW50Lm9uY2UoJ3JlYWR5JywgYXN5bmMgKCkgPT4gewogIGNvbnNvbGUubG9nKGBUZWNub0lBIGNvbmVjdGFkYSBjb21vICR7Y2xpZW50LnVzZXIudGFnfWApOwogIGZvciAoY29uc3QgZ3VpbGQgb2YgY2xpZW50Lmd1aWxkcy5jYWNoZS52YWx1ZXMoKSkgewogICAgdHJ5IHsgYXdhaXQgcmVnaXN0ZXJDb21tYW5kKGd1aWxkKTsgfQogICAgY2F0Y2ggKGVycm9yKSB7IGNvbnNvbGUuZXJyb3IoYE5vIHNlIHB1ZG8gcmVnaXN0cmFyIC9jaGFubmVsIGVuICR7Z3VpbGQuaWR9OmAsIGVycm9yLm1lc3NhZ2UpOyB9CiAgfQp9KTsKCmNsaWVudC5vbignZ3VpbGRDcmVhdGUnLCBhc3luYyBndWlsZCA9PiB7CiAgdHJ5IHsgYXdhaXQgcmVnaXN0ZXJDb21tYW5kKGd1aWxkKTsgfQogIGNhdGNoIChlcnJvcikgeyBjb25zb2xlLmVycm9yKGBObyBzZSBwdWRvIHJlZ2lzdHJhciAvY2hhbm5lbCBlbiAke2d1aWxkLmlkfTpgLCBlcnJvci5tZXNzYWdlKTsgfQp9KTsKCmNsaWVudC5vbignaW50ZXJhY3Rpb25DcmVhdGUnLCBhc3luYyBpbnRlcmFjdGlvbiA9PiB7CiAgaWYgKCFpbnRlcmFjdGlvbi5pc0NoYXRJbnB1dENvbW1hbmQoKSB8fCBpbnRlcmFjdGlvbi5jb21tYW5kTmFtZSAhPT0gJ2NoYW5uZWwnKSByZXR1cm47CiAgaWYgKCFpbnRlcmFjdGlvbi5tZW1iZXJQZXJtaXNzaW9ucz8uaGFzKFBlcm1pc3Npb25GbGFnc0JpdHMuTWFuYWdlR3VpbGQpKSB7CiAgICByZXR1cm4gaW50ZXJhY3Rpb24ucmVwbHkoeyBjb250ZW50OiAnU29sbyBhbGd1aWVuIGNvbiBwZXJtaXNvIEFkbWluaXN0cmFyIHNlcnZpZG9yIHB1ZWRlIGNhbWJpYXIgZWwgY2FuYWwuJywgZXBoZW1lcmFsOiB0cnVlIH0pOwogIH0KICBjb25zdCB0YXJnZXQgPSBpbnRlcmFjdGlvbi5vcHRpb25zLmdldENoYW5uZWwoJ2NhbmFsJywgdHJ1ZSk7CiAgaWYgKCF0YXJnZXQuaXNUZXh0QmFzZWQoKSB8fCAhdGFyZ2V0Lmd1aWxkKSB7CiAgICByZXR1cm4gaW50ZXJhY3Rpb24ucmVwbHkoeyBjb250ZW50OiAnRWxpZ2UgdW4gY2FuYWwgZGUgdGV4dG8gZGUgZXN0ZSBzZXJ2aWRvci4nLCBlcGhlbWVyYWw6IHRydWUgfSk7CiAgfQogIGNvbnN0IG1lID0gaW50ZXJhY3Rpb24uZ3VpbGQubWVtYmVycy5tZTsKICBjb25zdCBwZXJtaXNzaW9ucyA9IHRhcmdldC5wZXJtaXNzaW9uc0ZvcihtZSk7CiAgaWYgKCFwZXJtaXNzaW9ucz8uaGFzKFtQZXJtaXNzaW9uRmxhZ3NCaXRzLlZpZXdDaGFubmVsLCBQZXJtaXNzaW9uRmxhZ3NCaXRzLlNlbmRNZXNzYWdlcywgUGVybWlzc2lvbkZsYWdzQml0cy5SZWFkTWVzc2FnZUhpc3RvcnldKSkgewogICAgcmV0dXJuIGludGVyYWN0aW9uLnJlcGx5KHsgY29udGVudDogJ05lY2VzaXRvIHZlciBlbCBjYW5hbCwgZW52aWFyIG1lbnNhamVzIHkgbGVlciBlbCBoaXN0b3JpYWwgcGFyYSByZXNwb25kZXIgYWjDrS4nLCBlcGhlbWVyYWw6IHRydWUgfSk7CiAgfQogIGNoYW5uZWxCeUd1aWxkW2ludGVyYWN0aW9uLmd1aWxkSWRdID0gdGFyZ2V0LmlkOwogIHRyeSB7CiAgICBhd2FpdCBwZXJzaXN0Q29uZmlnKCk7CiAgICByZXR1cm4gaW50ZXJhY3Rpb24ucmVwbHkoeyBjb250ZW50OiBgTGlzdG86IHJlc3BvbmRlcsOpIGVuIDwjJHt0YXJnZXQuaWR9Pi5gLCBlcGhlbWVyYWw6IHRydWUgfSk7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGRlbGV0ZSBjaGFubmVsQnlHdWlsZFtpbnRlcmFjdGlvbi5ndWlsZElkXTsKICAgIGNvbnNvbGUuZXJyb3IoJ05vIHNlIHB1ZG8gZ3VhcmRhciBsYSBjb25maWd1cmFjacOzbjonLCBlcnJvcik7CiAgICByZXR1cm4gaW50ZXJhY3Rpb24ucmVwbHkoeyBjb250ZW50OiAnTm8gcHVkZSBndWFyZGFyIGVsIGNhbmFsLiBWZXJpZmljYSBxdWUgREFUQV9ESVIgcGVybWl0YSBlc2NyaXR1cmEgeSB0ZW5nYSBhbG1hY2VuYW1pZW50byBwZXJzaXN0ZW50ZS4nLCBlcGhlbWVyYWw6IHRydWUgfSk7CiAgfQp9KTsKCmNsaWVudC5vbignbWVzc2FnZUNyZWF0ZScsIGFzeW5jIG1lc3NhZ2UgPT4gewogIGlmICghbWVzc2FnZS5ndWlsZCB8fCBtZXNzYWdlLmF1dGhvci5ib3QgfHwgbWVzc2FnZS53ZWJob29rSWQpIHJldHVybjsKICBpZiAoY2hhbm5lbEJ5R3VpbGRbbWVzc2FnZS5ndWlsZC5pZF0gIT09IG1lc3NhZ2UuY2hhbm5lbElkKSByZXR1cm47CiAgY29uc3QgcXVlc3Rpb24gPSBtZXNzYWdlLmNvbnRlbnQudHJpbSgpOwogIGlmICghcXVlc3Rpb24pIHJldHVybjsKICB0cnkgewogICAgYXdhaXQgbWVzc2FnZS5jaGFubmVsLnNlbmRUeXBpbmcoKTsKICAgIGNvbnN0IGFuc3dlciA9IGF3YWl0IGFza0dlbWluaShxdWVzdGlvbik7CiAgICBhd2FpdCBzZW5kTG9uZ01lc3NhZ2UobWVzc2FnZS5jaGFubmVsLCBhbnN3ZXIpOwogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBjb25zb2xlLmVycm9yKCdFcnJvciByZXNwb25kaWVuZG8gZW4gRGlzY29yZDonLCBlcnJvci5tZXNzYWdlKTsKICAgIGF3YWl0IG1lc3NhZ2UucmVwbHkoeyBjb250ZW50OiBgTm8gcHVkZSByZXNwb25kZXIgZXN0YSB2ZXo6ICR7ZXJyb3IubWVzc2FnZX1gIH0pLmNhdGNoKCgpID0+IHt9KTsKICB9Cn0pOwoKbG9hZENvbmZpZygpCiAgLnRoZW4oKCkgPT4gY2xpZW50LmxvZ2luKHRva2VuKSkKICAuY2F0Y2goZXJyb3IgPT4geyBjb25zb2xlLmVycm9yKCdObyBwdWRlIGNhcmdhciBsYSBjb25maWd1cmFjacOzbiBkZWwgYm90OicsIGVycm9yKTsgcHJvY2Vzcy5leGl0KDEpOyB9KTsK
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const {
+  Client,
+  GatewayIntentBits,
+  PermissionFlagsBits,
+  SlashCommandBuilder,
+  ChannelType
+} = require('discord.js');
+
+const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
+const geminiKey = process.env.GEMINI_API_KEY;
+const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
+const configPath = path.join(dataDir, 'channel-config.json');
+
+if (!token) {
+  console.error('Falta el token de Discord. Define DISCORD_TOKEN, BOT_TOKEN o TOKEN en el panel del hosting.');
+  process.exit(1);
+}
+
+const command = new SlashCommandBuilder()
+  .setName('channel')
+  .setDescription('Elige el canal donde TecnoIA responderá en este servidor.')
+  .setDefaultMemberPermissions(PermissionFlagsBits.ManageGuild)
+  .addChannelOption(option => option
+    .setName('canal')
+    .setDescription('Canal de texto para las respuestas de TecnoIA')
+    .addChannelTypes(ChannelType.GuildText, ChannelType.GuildAnnouncement)
+    .setRequired(true));
+
+const client = new Client({
+  intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent]
+});
+
+let channelByGuild = {};
+let saveQueue = Promise.resolve();
+
+async function loadConfig() {
+  await fs.mkdir(dataDir, { recursive: true });
+  try {
+    const parsed = JSON.parse(await fs.readFile(configPath, 'utf8'));
+    channelByGuild = parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch (error) {
+    if (error.code !== 'ENOENT') throw error;
+    channelByGuild = {};
+  }
+}
+
+function persistConfig() {
+  saveQueue = saveQueue.then(async () => {
+    await fs.mkdir(dataDir, { recursive: true });
+    const temp = `${configPath}.tmp`;
+    await fs.writeFile(temp, JSON.stringify(channelByGuild, null, 2), { mode: 0o600 });
+    await fs.rename(temp, configPath);
+  });
+  return saveQueue;
+}
+
+async function registerCommand(guild) {
+  const commands = await guild.commands.fetch();
+  const existing = commands.find(item => item.name === command.name);
+  if (existing) await existing.edit(command.toJSON());
+  else await guild.commands.create(command.toJSON());
+}
+
+async function sendLongMessage(channel, text) {
+  const limit = 1900;
+  let remaining = String(text || '').trim();
+  if (!remaining) return;
+  while (remaining.length > limit) {
+    let splitAt = remaining.lastIndexOf('\n', limit);
+    if (splitAt < Math.floor(limit * 0.55)) splitAt = remaining.lastIndexOf(' ', limit);
+    if (splitAt < Math.floor(limit * 0.55)) splitAt = limit;
+    await channel.send({ content: remaining.slice(0, splitAt) });
+    remaining = remaining.slice(splitAt).trimStart();
+  }
+  if (remaining) await channel.send({ content: remaining });
+}
+
+async function askGemini(question) {
+  if (!geminiKey) throw new Error('El bot está en línea, pero falta la variable GEMINI_API_KEY para responder con IA.');
+  const needsSearch = /\b(busca|buscar|búscame|encuentra|canal(?:es)?|youtube|youtubers?|fuentes?|enlaces?|hoy|actual|actualidad|reciente|últim[oa]s?|noticias|precio|clima|tiempo real|quién es|qué pasó)\b/i.test(question);
+  const payload = {
+    system_instruction: { parts: [{ text: [
+      'Eres TecnoIA, una asistente general, profesional, amable, paciente y resolutiva. Ayudas con preguntas de cualquier tema.',
+      'Responde en el idioma de la persona. Sé clara, específica y directa; organiza en listas o pasos cuando ayuden.',
+      'Si te piden canales, busca opciones reales, enlaza solo fuentes encontradas y explica por qué son relevantes. No inventes nombres, hechos ni enlaces.',
+      'Para datos actuales usa búsqueda web cuando esté disponible. Reconoce incertidumbre y distingue hechos de recomendaciones.',
+      'No afirmes haber hecho acciones que no realizaste.'
+    ].join(' ') }] },
+    contents: [{ role: 'user', parts: [{ text: question.slice(0, 8000) }] }],
+    generationConfig: { temperature: 0.4, maxOutputTokens: 3500 }
+  };
+  if (needsSearch) payload.tools = [{ google_search: {} }];
+  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+    method: 'POST',
+    headers: { 'x-goog-api-key': geminiKey, 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    if (response.status === 429) throw new Error('La cuota de Gemini está agotada por ahora.');
+    if (response.status === 401 || response.status === 403) throw new Error('La clave de Gemini no tiene acceso. Revisa la variable GEMINI_API_KEY.');
+    throw new Error('Gemini no está disponible en este momento.');
+  }
+  const candidate = data.candidates?.[0];
+  const answer = (candidate?.content?.parts || []).map(part => part.text || '').join('').trim();
+  if (!answer) throw new Error('Gemini no devolvió una respuesta. Inténtalo de nuevo.');
+  const links = (candidate?.groundingMetadata?.groundingChunks || [])
+    .map(chunk => chunk.web)
+    .filter(web => web?.uri && /^https:\/\//i.test(web.uri))
+    .map(web => `• [${String(web.title || web.uri).replace(/[\[\]]/g, '')}](${web.uri})`);
+  const uniqueLinks = [...new Set(links)].slice(0, 5);
+  return uniqueLinks.length ? `${answer}\n\nFuentes:\n${uniqueLinks.join('\n')}` : answer;
+}
+
+client.once('ready', async () => {
+  console.log(`TecnoIA conectada como ${client.user.tag}`);
+  for (const guild of client.guilds.cache.values()) {
+    try { await registerCommand(guild); }
+    catch (error) { console.error(`No se pudo registrar /channel en ${guild.id}:`, error.message); }
+  }
+});
+
+client.on('guildCreate', async guild => {
+  try { await registerCommand(guild); }
+  catch (error) { console.error(`No se pudo registrar /channel en ${guild.id}:`, error.message); }
+});
+
+client.on('interactionCreate', async interaction => {
+  if (!interaction.isChatInputCommand() || interaction.commandName !== 'channel') return;
+  if (!interaction.memberPermissions?.has(PermissionFlagsBits.ManageGuild)) {
+    return interaction.reply({ content: 'Solo alguien con permiso Administrar servidor puede cambiar el canal.', ephemeral: true });
+  }
+  const target = interaction.options.getChannel('canal', true);
+  if (!target.isTextBased() || !target.guild) {
+    return interaction.reply({ content: 'Elige un canal de texto de este servidor.', ephemeral: true });
+  }
+  const me = interaction.guild.members.me;
+  const permissions = target.permissionsFor(me);
+  if (!permissions?.has([PermissionFlagsBits.ViewChannel, PermissionFlagsBits.SendMessages, PermissionFlagsBits.ReadMessageHistory])) {
+    return interaction.reply({ content: 'Necesito ver el canal, enviar mensajes y leer el historial para responder ahí.', ephemeral: true });
+  }
+  channelByGuild[interaction.guildId] = target.id;
+  try {
+    await persistConfig();
+    return interaction.reply({ content: `Listo: responderé en <#${target.id}>.`, ephemeral: true });
+  } catch (error) {
+    delete channelByGuild[interaction.guildId];
+    console.error('No se pudo guardar la configuración:', error);
+    return interaction.reply({ content: 'No pude guardar el canal. Verifica que DATA_DIR permita escritura y tenga almacenamiento persistente.', ephemeral: true });
+  }
+});
+
+client.on('messageCreate', async message => {
+  if (!message.guild || message.author.bot || message.webhookId) return;
+  if (channelByGuild[message.guild.id] !== message.channelId) return;
+  const question = message.content.trim();
+  if (!question) return;
+  try {
+    await message.channel.sendTyping();
+    const answer = await askGemini(question);
+    await sendLongMessage(message.channel, answer);
+  } catch (error) {
+    console.error('Error respondiendo en Discord:', error.message);
+    await message.reply({ content: `No pude responder esta vez: ${error.message}` }).catch(() => {});
+  }
+});
+
+loadConfig()
+  .then(() => client.login(token))
+  .catch(error => { console.error('No pude cargar la configuración del bot:', error); process.exit(1); });
