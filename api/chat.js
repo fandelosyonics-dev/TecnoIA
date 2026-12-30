@@ -25,7 +25,7 @@ module.exports = async function handler(req, res) {
 
     const lastPrompt = String(messages[messages.length - 1]?.content || '');
     const needsSearch = /\b(busca|buscar|búscame|encuentra|canales?|youtube|youtubers?|fuentes?|enlaces?|hoy|actual|actualidad|reciente|últim[oa]s?|noticias|precio|clima|tiempo real|quién es|qué pasó)\b/i.test(lastPrompt);
-    const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+    const model = 'gemini-3.5-flash-lite';
     const requestBody = {
       system_instruction: {
         parts: [{ text: [
