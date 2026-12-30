@@ -1,21 +1,19 @@
 # TecnoIA
 
-Asistente general con Gemini, interfaz web y bot de Discord. El proyecto web se publica en Vercel. El bot de Discord necesita ejecutarse como proceso persistente en un servicio aparte; una función web no mantiene la conexión de Discord en línea 24/7.
+Asistente general con Gemini, interfaz web y bot de Discord. La web se publica en Vercel; el bot se ejecuta como proceso persistente aparte.
 
-## Bot de Discord: comando `/channel`
+## Arrancar el bot de Discord
 
-1. Crea una aplicación y un bot en [Discord Developer Portal](https://discord.com/developers/applications), activa **Message Content Intent** y agrega el bot al servidor con permisos para ver canales, leer historial, enviar mensajes y usar comandos de aplicación.
-2. En el servicio persistente del bot, ejecuta `npm install` y usa `npm run start:bot` como comando de inicio.
-3. Añade estas variables en el panel de secretos del servicio:
-   - `DISCORD_TOKEN`: token del bot de Discord; **no lo agregues al repositorio, a GitHub ni al código**.
-   - `DISCORD_CLIENT_ID`: ID de la aplicación de Discord.
-   - `GEMINI_API_KEY`: clave de Gemini API.
-   - `GEMINI_MODEL`: opcional; por defecto `gemini-3.5-flash-lite`.
-   - `DATA_DIR`: ruta del disco persistente, por ejemplo `/data`.
-4. Monta almacenamiento persistente en `/data`, invita el bot al servidor y ejecuta `/channel`. El comando requiere **Administrar servidor**; el bot responderá los mensajes nuevos en el canal elegido.
+El hosting puede iniciar `index.js` desde la raíz del repositorio; ese archivo arranca `bot.js`. El bot acepta el token en la variable que ya uses en el panel: `DISCORD_TOKEN`, `BOT_TOKEN` o `TOKEN`.
 
-Hay una plantilla vacía en `.env.example` para identificar los nombres de las variables. Nunca pongas tokens reales en ese archivo. Si el token de Discord se expuso, restablécelo desde Discord Developer Portal.
+1. En [Discord Developer Portal](https://discord.com/developers/applications), activa **Message Content Intent** para el bot e invítalo con los permisos de ver canales, leer historial, enviar mensajes y usar comandos de aplicación.
+2. En las variables secretas del hosting, deja el token del bot como `TOKEN` (o `DISCORD_TOKEN` / `BOT_TOKEN`) y añade `GEMINI_API_KEY` para que pueda generar respuestas. `GEMINI_MODEL` es opcional; por defecto `gemini-3.5-flash-lite`.
+3. Mantén `npm install` como instalación. Arranca con `node index.js` o `npm run start:bot`.
+4. Si quieres conservar el canal configurado al reiniciar, monta un disco persistente en `/data` y configura `DATA_DIR=/data`.
+5. Con el bot en línea, un administrador usa `/channel` y elige un canal. El bot responde mensajes nuevos en el canal seleccionado para ese servidor.
+
+No pegues tokens en GitHub ni en archivos del repositorio. `.env.example` solo muestra los nombres; sus valores están vacíos. Si un token quedó expuesto, rótalo en el portal correspondiente.
 
 ## Web
 
-La interfaz está en `public/` y la API de chat en `api/chat.js`. En Vercel configura `GEMINI_API_KEY` como variable secreta del servidor y redepliega. La variable `DISCORD_TOKEN` corresponde solo al servicio persistente del bot; ponerla en Vercel no mantiene al bot de Discord conectado.
+La interfaz está en `public/` y la API en `api/chat.js`. En Vercel configura `GEMINI_API_KEY` como variable sensible del servidor y redepliega. `DISCORD_TOKEN` configura el proceso persistente del bot; no convierte a Vercel en un host de bot siempre activo.
