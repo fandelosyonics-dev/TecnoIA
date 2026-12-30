@@ -5,20 +5,17 @@ const {
   GatewayIntentBits,
   PermissionFlagsBits,
   SlashCommandBuilder,
-  ChannelType,
-  REST,
-  Routes
+  ChannelType
 } = require('discord.js');
 
 const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
-const clientId = process.env.DISCORD_CLIENT_ID || process.env.CLIENT_ID;
 const geminiKey = process.env.GEMINI_API_KEY;
 const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
 const configPath = path.join(dataDir, 'channel-config.json');
 
-if (!token || !clientId || !geminiKey) {
-  console.error('Configura DISCORD_TOKEN, DISCORD_CLIENT_ID y GEMINI_API_KEY como variables secretas.');
+if (!token) {
+  console.error('Falta el token de Discord. Define DISCORD_TOKEN, BOT_TOKEN o TOKEN en el panel del hosting.');
   process.exit(1);
 }
 
@@ -82,6 +79,7 @@ async function sendLongMessage(channel, text) {
 }
 
 async function askGemini(question) {
+  if (!geminiKey) throw new Error('El bot está en línea, pero falta la variable GEMINI_API_KEY para responder con IA.');
   const needsSearch = /\b(busca|buscar|búscame|encuentra|canal(?:es)?|youtube|youtubers?|fuentes?|enlaces?|hoy|actual|actualidad|reciente|últim[oa]s?|noticias|precio|clima|tiempo real|quién es|qué pasó)\b/i.test(question);
   const payload = {
     system_instruction: { parts: [{ text: [
