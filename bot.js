@@ -117,7 +117,7 @@ async function askGemini(question) {
 }
 
 client.once('ready', async () => {
-  client.user.setPresence({ status: 'dnd', activities: [{ name: 'Leyendo Todo Lo Que Me Escriben', type: ActivityType.Custom }] });
+  client.user.setPresence({ status: 'dnd', activities: [{ type: ActivityType.Custom, state: 'Leyendo Todo Lo Que Me Escriben' }] });
   console.log(`TecnoIA conectada como ${client.user.tag}`);
   for (const guild of client.guilds.cache.values()) {
     try { await registerCommand(guild); }
