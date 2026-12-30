@@ -26,18 +26,22 @@ const server = http.createServer(async (req, res) => {
       const { messages } = await readBody(req);
       if (!Array.isArray(messages) || messages.length === 0 || messages.length > 30) return send(res, 400, { error: 'Envía una conversación válida (máximo 30 mensajes).' });
       const clean = messages.map(m => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: String(m.content || '').slice(0, 4000) }));
-      if (!process.env.MODEL_API_KEY) return send(res, 503, { error: 'TecnoIA ya está instalada, pero falta configurar MODEL_API_KEY en las variables secretas del despliegue.' });
-      const base = (process.env.MODEL_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, '');
-      const model = process.env.MODEL_NAME || 'gpt-4o-mini';
-      const response = await fetch(`${base}/chat/completions`, {
+      if (!process.env.GEMINI_API_KEY) return send(res, 503, { error: 'Falta configurar GEMINI_API_KEY como variable secreta del servicio.' });
+      const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+      const contents = clean.map(m => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
         method: 'POST',
-        headers: { 'Authorization': `Bearer ${process.env.MODEL_API_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model, messages: [{ role: 'system', content: 'Eres TecnoIA, una asistente útil, clara y amable. Responde en español salvo que la persona use otro idioma. No afirmes haber realizado acciones que no hiciste.' }, ...clean], temperature: 0.7 })
+        headers: { 'x-goog-api-key': process.env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          system_instruction: { parts: [{ text: 'Eres TecnoIA, una asistente general, útil, clara y amable. Ayuda con preguntas de cualquier tema y responde en español salvo que la persona use otro idioma. Si no sabes algo, dilo con honestidad. No afirmes haber realizado acciones que no hiciste.' }] },
+          contents,
+          generationConfig: { temperature: 0.7, maxOutputTokens: 4096 }
+        })
       });
       const data = await response.json().catch(() => ({}));
-      if (!response.ok) return send(res, 502, { error: data.error?.message || `El proveedor del modelo respondió con error (${response.status}).` });
-      const answer = data.choices?.[0]?.message?.content;
-      if (!answer) return send(res, 502, { error: 'El proveedor no devolvió una respuesta.' });
+      if (!response.ok) return send(res, 502, { error: data.error?.message || `Gemini respondió con error (${response.status}).` });
+      const answer = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
+      if (!answer) return send(res, 502, { error: 'Gemini no devolvió una respuesta; intenta formularlo de otra manera.' });
       return send(res, 200, { answer });
     } catch (e) {
       return send(res, 400, { error: e.message || 'No se pudo procesar el mensaje.' });
