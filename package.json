@@ -1,8 +1,14 @@
 {
   "name": "tecnoia",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Chat web de TecnoIA con API compatible con OpenAI",
-  "scripts": { "start": "node server.js" },
+  "description": "Chat web y bot de Discord TecnoIA con Gemini",
+  "scripts": {
+    "start": "node server.js",
+    "start:bot": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  },
   "engines": { "node": ">=18" }
 }
