@@ -1,1 +1,61 @@
-Y29uc3QgaHR0cCA9IHJlcXVpcmUoJ25vZGU6aHR0cCcpOwpjb25zdCBmcyA9IHJlcXVpcmUoJ25vZGU6ZnMnKTsKY29uc3QgcGF0aCA9IHJlcXVpcmUoJ25vZGU6cGF0aCcpOwoKY29uc3QgUE9SVCA9IE51bWJlcihwcm9jZXNzLmVudi5QT1JUIHx8IDMwMDApOwpjb25zdCBST09UID0gcGF0aC5qb2luKF9fZGlybmFtZSwgJ3B1YmxpYycpOwpjb25zdCBNSU1FID0geyAnLmh0bWwnOiAndGV4dC9odG1sOyBjaGFyc2V0PXV0Zi04JywgJy5jc3MnOiAndGV4dC9jc3M7IGNoYXJzZXQ9dXRmLTgnLCAnLmpzJzogJ3RleHQvamF2YXNjcmlwdDsgY2hhcnNldD11dGYtOCcsICcuc3ZnJzogJ2ltYWdlL3N2Zyt4bWwnIH07CgpmdW5jdGlvbiBzZW5kKHJlcywgc3RhdHVzLCBkYXRhLCB0eXBlID0gJ2FwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgnKSB7CiAgcmVzLndyaXRlSGVhZChzdGF0dXMsIHsgJ0NvbnRlbnQtVHlwZSc6IHR5cGUsICdYLUNvbnRlbnQtVHlwZS1PcHRpb25zJzogJ25vc25pZmYnLCAnWC1GcmFtZS1PcHRpb25zJzogJ0RFTlknLCAnUmVmZXJyZXItUG9saWN5JzogJ25vLXJlZmVycmVyJyB9KTsKICByZXMuZW5kKHR5cGVvZiBkYXRhID09PSAnc3RyaW5nJyA/IGRhdGEgOiBKU09OLnN0cmluZ2lmeShkYXRhKSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlYWRCb2R5KHJlcSkgewogIGxldCBib2R5ID0gJyc7CiAgZm9yIGF3YWl0IChjb25zdCBjaHVuayBvZiByZXEpIHsKICAgIGJvZHkgKz0gY2h1bms7CiAgICBpZiAoYm9keS5sZW5ndGggPiAyMDAwMCkgdGhyb3cgbmV3IEVycm9yKCdFbCBtZW5zYWplIHN1cGVyYSBlbCBsw61taXRlIHBlcm1pdGlkby4nKTsKICB9CiAgcmV0dXJuIEpTT04ucGFyc2UoYm9keSB8fCAne30nKTsKfQoKY29uc3Qgc2VydmVyID0gaHR0cC5jcmVhdGVTZXJ2ZXIoYXN5bmMgKHJlcSwgcmVzKSA9PiB7CiAgaWYgKHJlcS5tZXRob2QgPT09ICdQT1NUJyAmJiByZXEudXJsID09PSAnL2FwaS9jaGF0JykgewogICAgdHJ5IHsKICAgICAgY29uc3QgeyBtZXNzYWdlcyB9ID0gYXdhaXQgcmVhZEJvZHkocmVxKTsKICAgICAgaWYgKCFBcnJheS5pc0FycmF5KG1lc3NhZ2VzKSB8fCBtZXNzYWdlcy5sZW5ndGggPT09IDAgfHwgbWVzc2FnZXMubGVuZ3RoID4gMzApIHJldHVybiBzZW5kKHJlcywgNDAwLCB7IGVycm9yOiAnRW52w61hIHVuYSBjb252ZXJzYWNpw7NuIHbDoWxpZGEgKG3DoXhpbW8gMzAgbWVuc2FqZXMpLicgfSk7CiAgICAgIGNvbnN0IGNsZWFuID0gbWVzc2FnZXMubWFwKG0gPT4gKHsgcm9sZTogbS5yb2xlID09PSAnYXNzaXN0YW50JyA/ICdhc3Npc3RhbnQnIDogJ3VzZXInLCBjb250ZW50OiBTdHJpbmcobS5jb250ZW50IHx8ICcnKS5zbGljZSgwLCA0MDAwKSB9KSk7CiAgICAgIGlmICghcHJvY2Vzcy5lbnYuR0VNSU5JX0FQSV9LRVkpIHJldHVybiBzZW5kKHJlcywgNTAzLCB7IGVycm9yOiAnRmFsdGEgY29uZmlndXJhciBHRU1JTklfQVBJX0tFWSBjb21vIHZhcmlhYmxlIHNlY3JldGEgZGVsIHNlcnZpY2lvLicgfSk7CiAgICAgIGNvbnN0IG1vZGVsID0gcHJvY2Vzcy5lbnYuR0VNSU5JX01PREVMIHx8ICdnZW1pbmktMy41LWZsYXNoLWxpdGUnOwogICAgICBjb25zdCBjb250ZW50cyA9IGNsZWFuLm1hcChtID0+ICh7IHJvbGU6IG0ucm9sZSA9PT0gJ2Fzc2lzdGFudCcgPyAnbW9kZWwnIDogJ3VzZXInLCBwYXJ0czogW3sgdGV4dDogbS5jb250ZW50IH1dIH0pKTsKICAgICAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChgaHR0cHM6Ly9nZW5lcmF0aXZlbGFuZ3VhZ2UuZ29vZ2xlYXBpcy5jb20vdjFiZXRhL21vZGVscy8ke2VuY29kZVVSSUNvbXBvbmVudChtb2RlbCl9OmdlbmVyYXRlQ29udGVudGAsIHsKICAgICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgICBoZWFkZXJzOiB7ICd4LWdvb2ctYXBpLWtleSc6IHByb2Nlc3MuZW52LkdFTUlOSV9BUElfS0VZLCAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nIH0sCiAgICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoewogICAgICAgICAgc3lzdGVtX2luc3RydWN0aW9uOiB7IHBhcnRzOiBbeyB0ZXh0OiAnRXJlcyBUZWNub0lBLCB1bmEgYXNpc3RlbnRlIGdlbmVyYWwsIMO6dGlsLCBjbGFyYSB5IGFtYWJsZS4gQXl1ZGEgY29uIHByZWd1bnRhcyBkZSBjdWFscXVpZXIgdGVtYSB5IHJlc3BvbmRlIGVuIGVzcGHDsW9sIHNhbHZvIHF1ZSBsYSBwZXJzb25hIHVzZSBvdHJvIGlkaW9tYS4gU2kgbm8gc2FiZXMgYWxnbywgZGlsbyBjb24gaG9uZXN0aWRhZC4gTm8gYWZpcm1lcyBoYWJlciByZWFsaXphZG8gYWNjaW9uZXMgcXVlIG5vIGhpY2lzdGUuJyB9XSB9LAogICAgICAgICAgY29udGVudHMsCiAgICAgICAgICBnZW5lcmF0aW9uQ29uZmlnOiB7IHRlbXBlcmF0dXJlOiAwLjcsIG1heE91dHB1dFRva2VuczogNDA5NiB9CiAgICAgICAgfSkKICAgICAgfSk7CiAgICAgIGNvbnN0IGRhdGEgPSBhd2FpdCByZXNwb25zZS5qc29uKCkuY2F0Y2goKCkgPT4gKHt9KSk7CiAgICAgIGlmICghcmVzcG9uc2Uub2spIHJldHVybiBzZW5kKHJlcywgNTAyLCB7IGVycm9yOiBkYXRhLmVycm9yPy5tZXNzYWdlIHx8IGBHZW1pbmkgcmVzcG9uZGnDsyBjb24gZXJyb3IgKCR7cmVzcG9uc2Uuc3RhdHVzfSkuYCB9KTsKICAgICAgY29uc3QgYW5zd2VyID0gKGRhdGEuY2FuZGlkYXRlcz8uWzBdPy5jb250ZW50Py5wYXJ0cyB8fCBbXSkubWFwKHAgPT4gcC50ZXh0IHx8ICcnKS5qb2luKCcnKS50cmltKCk7CiAgICAgIGlmICghYW5zd2VyKSByZXR1cm4gc2VuZChyZXMsIDUwMiwgeyBlcnJvcjogJ0dlbWluaSBubyBkZXZvbHZpw7MgdW5hIHJlc3B1ZXN0YTsgaW50ZW50YSBmb3JtdWxhcmxvIGRlIG90cmEgbWFuZXJhLicgfSk7CiAgICAgIHJldHVybiBzZW5kKHJlcywgMjAwLCB7IGFuc3dlciB9KTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgcmV0dXJuIHNlbmQocmVzLCA0MDAsIHsgZXJyb3I6IGUubWVzc2FnZSB8fCAnTm8gc2UgcHVkbyBwcm9jZXNhciBlbCBtZW5zYWplLicgfSk7CiAgICB9CiAgfQogIGlmIChyZXEubWV0aG9kICE9PSAnR0VUJyAmJiByZXEubWV0aG9kICE9PSAnSEVBRCcpIHJldHVybiBzZW5kKHJlcywgNDA1LCB7IGVycm9yOiAnTcOpdG9kbyBubyBwZXJtaXRpZG8uJyB9KTsKICBsZXQgcGF0aG5hbWUgPSBkZWNvZGVVUklDb21wb25lbnQoKHJlcS51cmwgfHwgJy8nKS5zcGxpdCgnPycpWzBdKTsKICBpZiAocGF0aG5hbWUgPT09ICcvJykgcGF0aG5hbWUgPSAnL2luZGV4Lmh0bWwnOwogIGNvbnN0IGZpbGUgPSBwYXRoLnJlc29sdmUoUk9PVCwgYC4ke3BhdGhuYW1lfWApOwogIGlmICghZmlsZS5zdGFydHNXaXRoKFJPT1QgKyBwYXRoLnNlcCkpIHJldHVybiBzZW5kKHJlcywgNDAzLCB7IGVycm9yOiAnQWNjZXNvIGRlbmVnYWRvLicgfSk7CiAgZnMucmVhZEZpbGUoZmlsZSwgKGVyciwgY29udGVudCkgPT4gewogICAgaWYgKGVycikgcmV0dXJuIHNlbmQocmVzLCA0MDQsICdObyBzZSBlbmNvbnRyw7MgbGEgcMOhZ2luYS4nLCAndGV4dC9wbGFpbjsgY2hhcnNldD11dGYtOCcpOwogICAgcmVzLndyaXRlSGVhZCgyMDAsIHsgJ0NvbnRlbnQtVHlwZSc6IE1JTUVbcGF0aC5leHRuYW1lKGZpbGUpXSB8fCAnYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtJywgJ1gtQ29udGVudC1UeXBlLU9wdGlvbnMnOiAnbm9zbmlmZicsICdYLUZyYW1lLU9wdGlvbnMnOiAnREVOWScsICdSZWZlcnJlci1Qb2xpY3knOiAnbm8tcmVmZXJyZXInIH0pOwogICAgcmVzLmVuZChjb250ZW50KTsKICB9KTsKfSk7CnNlcnZlci5saXN0ZW4oUE9SVCwgJzAuMC4wLjAnLCAoKSA9PiBjb25zb2xlLmxvZyhgVGVjbm9JQSBsaXN0YSBlbiBlbCBwdWVydG8gJHtQT1JUfWApKTsK
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+
+const PORT = Number(process.env.PORT || 3000);
+const ROOT = path.join(__dirname, 'public');
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml' };
+
+function send(res, status, data, type = 'application/json; charset=utf-8') {
+  res.writeHead(status, { 'Content-Type': type, 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer' });
+  res.end(typeof data === 'string' ? data : JSON.stringify(data));
+}
+
+async function readBody(req) {
+  let body = '';
+  for await (const chunk of req) {
+    body += chunk;
+    if (body.length > 20000) throw new Error('El mensaje supera el límite permitido.');
+  }
+  return JSON.parse(body || '{}');
+}
+
+const server = http.createServer(async (req, res) => {
+  if (req.method === 'POST' && req.url === '/api/chat') {
+    try {
+      const { messages } = await readBody(req);
+      if (!Array.isArray(messages) || messages.length === 0 || messages.length > 30) return send(res, 400, { error: 'Envía una conversación válida (máximo 30 mensajes).' });
+      const clean = messages.map(m => ({ role: m.role === 'assistant' ? 'assistant' : 'user', content: String(m.content || '').slice(0, 4000) }));
+      if (!process.env.GEMINI_API_KEY) return send(res, 503, { error: 'Falta configurar GEMINI_API_KEY como variable secreta del servicio.' });
+      const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+      const contents = clean.map(m => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
+      const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+        method: 'POST',
+        headers: { 'x-goog-api-key': process.env.GEMINI_API_KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          system_instruction: { parts: [{ text: 'Eres TecnoIA, una asistente general, útil, clara y amable. Ayuda con preguntas de cualquier tema y responde en español salvo que la persona use otro idioma. Si no sabes algo, dilo con honestidad. No afirmes haber realizado acciones que no hiciste.' }] },
+          contents,
+          generationConfig: { temperature: 0.7, maxOutputTokens: 4096 }
+        })
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) return send(res, 502, { error: data.error?.message || `Gemini respondió con error (${response.status}).` });
+      const answer = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
+      if (!answer) return send(res, 502, { error: 'Gemini no devolvió una respuesta; intenta formularlo de otra manera.' });
+      return send(res, 200, { answer });
+    } catch (e) {
+      return send(res, 400, { error: e.message || 'No se pudo procesar el mensaje.' });
+    }
+  }
+  if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, { error: 'Método no permitido.' });
+  let pathname = decodeURIComponent((req.url || '/').split('?')[0]);
+  if (pathname === '/') pathname = '/index.html';
+  const file = path.resolve(ROOT, `.${pathname}`);
+  if (!file.startsWith(ROOT + path.sep)) return send(res, 403, { error: 'Acceso denegado.' });
+  fs.readFile(file, (err, content) => {
+    if (err) return send(res, 404, 'No se encontró la página.', 'text/plain; charset=utf-8');
+    res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer' });
+    res.end(content);
+  });
+});
+server.listen(PORT, '0.0.0.0', () => console.log(`TecnoIA lista en el puerto ${PORT}`));
