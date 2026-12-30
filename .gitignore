@@ -1,1 +1,5 @@
-bm9kZV9tb2R1bGVzLwpkYXRhLwouZW52Ci5lbnYuKgohLmVudi5leGFtcGxlCg==
+node_modules/
+data/
+.env
+.env.*
+!.env.example
