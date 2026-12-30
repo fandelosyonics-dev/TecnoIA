@@ -10,8 +10,8 @@ const {
   Routes
 } = require('discord.js');
 
-const token = process.env.DISCORD_TOKEN;
-const clientId = process.env.DISCORD_CLIENT_ID;
+const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
+const clientId = process.env.DISCORD_CLIENT_ID || process.env.CLIENT_ID;
 const geminiKey = process.env.GEMINI_API_KEY;
 const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
