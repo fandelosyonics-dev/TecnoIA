@@ -1,3 +1,1 @@
-// Punto de entrada para paneles de hosting que arrancan automáticamente index.js.
-// El token puede llamarse DISCORD_TOKEN, BOT_TOKEN o TOKEN.
-require('./bot.js');
+Ly8gUHVudG8gZGUgZW50cmFkYSBwYXJhIHBhbmVsZXMgZGUgaG9zdGluZyBxdWUgYXJyYW5jYW4gYXV0b23DoXRpY2FtZW50ZSBpbmRleC5qcy4KLy8gRWwgdG9rZW4gcHVlZGUgbGxhbWFyc2UgRElTQ09SRF9UT0tFTiwgQk9UX1RPS0VOIG8gVE9LRU4uCnJlcXVpcmUoJy4vYm90LmpzJyk7Cg==
