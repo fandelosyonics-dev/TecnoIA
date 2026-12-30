@@ -11,7 +11,7 @@ const {
 
 const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
 const geminiKey = process.env.GEMINI_API_KEY;
-const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const model = 'gemini-3.5-flash-lite';
 const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
 const configPath = path.join(dataDir, 'channel-config.json');
 
@@ -160,13 +160,19 @@ client.on('messageCreate', async message => {
   if (channelByGuild[message.guild.id] !== message.channelId) return;
   const question = message.content.trim();
   if (!question) return;
+  let typingTimer;
   try {
     await message.channel.sendTyping();
+    typingTimer = setInterval(() => {
+      message.channel.sendTyping().catch(error => console.error('No pude renovar el indicador de escritura:', error.message));
+    }, 8000);
     const answer = await askGemini(question);
     await sendLongMessage(message.channel, answer);
   } catch (error) {
     console.error('Error respondiendo en Discord:', error.message);
     await message.reply({ content: `No pude responder esta vez: ${error.message}` }).catch(() => {});
+  } finally {
+    if (typingTimer) clearInterval(typingTimer);
   }
 });
 
