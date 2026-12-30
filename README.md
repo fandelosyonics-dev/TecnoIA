@@ -1,22 +1,21 @@
 # TecnoIA
 
-Chat web en español con una interfaz adaptable a móvil y un backend Node.js que conecta de forma segura con cualquier proveedor compatible con la API de chat de OpenAI.
+Chat web general en español con interfaz adaptable a móvil y backend Node.js conectado de forma segura a Gemini. La clave del modelo solo se lee en el servidor desde una variable de entorno; no la agregues al código ni a GitHub.
 
 ## Ejecutar localmente
 
-Requiere Node.js 18 o superior. Define variables de entorno; no pongas claves en el código ni en GitHub:
+Requiere Node.js 18 o superior. Configura tu clave de Gemini como variable de entorno y ejecuta:
 
 ```sh
-MODEL_API_KEY=tu_clave MODEL_NAME=gpt-4o-mini npm start
+GEMINI_API_KEY=tu_clave npm start
 ```
 
 Abre `http://localhost:3000`.
 
 ## Variables para Railway u otro hosting
 
-- `MODEL_API_KEY`: clave secreta del proveedor de IA.
-- `MODEL_BASE_URL`: opcional; por defecto `https://api.openai.com/v1`.
-- `MODEL_NAME`: opcional; por defecto `gpt-4o-mini`.
+- `GEMINI_API_KEY`: clave secreta habilitada para Gemini API.
+- `GEMINI_MODEL`: opcional; por defecto `gemini-3.5-flash-lite`.
 - `PORT`: Railway lo define automáticamente.
 
-El servidor añade `/chat/completions` a `MODEL_BASE_URL`. Guarda `MODEL_API_KEY` solo como variable secreta del servicio de hosting. La aplicación no necesita ni usa Client ID de OAuth.
+Guarda `GEMINI_API_KEY` solo en las variables secretas del servicio. No la publiques ni la pongas en archivos del repositorio. El uso de la API está sujeto a cuotas y a las condiciones de tu proyecto de Google AI Studio.
