@@ -1,1 +1,19 @@
-IyBUZWNub0lBCgpBc2lzdGVudGUgZ2VuZXJhbCBjb24gR2VtaW5pLCBpbnRlcmZheiB3ZWIgeSBib3QgZGUgRGlzY29yZC4gTGEgd2ViIHNlIHB1YmxpY2EgZW4gVmVyY2VsOyBlbCBib3Qgc2UgZWplY3V0YSBjb21vIHByb2Nlc28gcGVyc2lzdGVudGUgYXBhcnRlLgoKIyMgQXJyYW5jYXIgZWwgYm90IGRlIERpc2NvcmQKCkVsIGhvc3RpbmcgcHVlZGUgaW5pY2lhciBgaW5kZXguanNgIGRlc2RlIGxhIHJhw616IGRlbCByZXBvc2l0b3JpbzsgZXNlIGFyY2hpdm8gYXJyYW5jYSBgYm90LmpzYC4gRWwgYm90IGFjZXB0YSBlbCB0b2tlbiBlbiBsYSB2YXJpYWJsZSBxdWUgeWEgdXNlcyBlbiBlbCBwYW5lbDogYERJU0NPUkRfVE9LRU5gLCBgQk9UX1RPS0VOYCBvIGBUT0tFTmAuCgoxLiBFbiBbRGlzY29yZCBEZXZlbG9wZXIgUG9ydGFsXShodHRwczovL2Rpc2NvcmQuY29tL2RldmVsb3BlcnMvYXBwbGljYXRpb25zKSwgYWN0aXZhICoqTWVzc2FnZSBDb250ZW50IEludGVudCoqIHBhcmEgZWwgYm90IGUgaW52w610YWxvIGNvbiBsb3MgcGVybWlzb3MgZGUgdmVyIGNhbmFsZXMsIGxlZXIgaGlzdG9yaWFsLCBlbnZpYXIgbWVuc2FqZXMgeSB1c2FyIGNvbWFuZG9zIGRlIGFwbGljYWNpw7NuLgoyLiBFbiBsYXMgdmFyaWFibGVzIHNlY3JldGFzIGRlbCBob3N0aW5nLCBkZWphIGVsIHRva2VuIGRlbCBib3QgY29tbyBgVE9LRU5gIChvIGBESVNDT1JEX1RPS0VOYCAvIGBCT1RfVE9LRU5gKSB5IGHDsWFkZSBgR0VNSU5JX0FQSV9LRVlgIHBhcmEgcXVlIHB1ZWRhIGdlbmVyYXIgcmVzcHVlc3Rhcy4gYEdFTUlOSV9NT0RFTGAgZXMgb3BjaW9uYWw7IHBvciBkZWZlY3RvIGBnZW1pbmktMy41LWZsYXNoLWxpdGVgLgozLiBNYW50w6luIGBucG0gaW5zdGFsbGAgY29tbyBpbnN0YWxhY2nDs24uIEFycmFuY2EgY29uIGBub2RlIGluZGV4LmpzYCBvIGBucG0gcnVuIHN0YXJ0OmJvdGAuCjQuIFNpIHF1aWVyZXMgY29uc2VydmFyIGVsIGNhbmFsIGNvbmZpZ3VyYWRvIGFsIHJlaW5pY2lhciwgbW9udGEgdW4gZGlzY28gcGVyc2lzdGVudGUgZW4gYC9kYXRhYCB5IGNvbmZpZ3VyYSBgREFUQV9ESVI9L2RhdGFgLgo1LiBDb24gZWwgYm90IGVuIGzDrW5lYSwgdW4gYWRtaW5pc3RyYWRvciB1c2EgYC9jaGFubmVsYCB5IGVsaWdlIHVuIGNhbmFsLiBFbCBib3QgcmVzcG9uZGUgbWVuc2FqZXMgbnVldm9zIGVuIGVsIGNhbmFsIHNlbGVjY2lvbmFkbyBwYXJhIGVzZSBzZXJ2aWRvci4KCk5vIHBlZ3VlcyB0b2tlbnMgZW4gR2l0SHViIG5pIGVuIGFyY2hpdm9zIGRlbCByZXBvc2l0b3Jpby4gYC5lbnYuZXhhbXBsZWAgc29sbyBtdWVzdHJhIGxvcyBub21icmVzOyBzdXMgdmFsb3JlcyBlc3TDoW4gdmFjw61vcy4gU2kgdW4gdG9rZW4gcXVlZMOzIGV4cHVlc3RvLCByw7N0YWxvIGVuIGVsIHBvcnRhbCBjb3JyZXNwb25kaWVudGUuCgojIyBXZWIKCkxhIGludGVyZmF6IGVzdMOhIGVuIGBwdWJsaWMvYCB5IGxhIEFQSSBlbiBgYXBpL2NoYXQuanNgLiBFbiBWZXJjZWwgY29uZmlndXJhIGBHRU1JTklfQVBJX0tFWWAgY29tbyB2YXJpYWJsZSBzZW5zaWJsZSBkZWwgc2Vydmlkb3IgeSByZWRlcGxpZWdhLiBgRElTQ09SRF9UT0tFTmAgY29uZmlndXJhIGVsIHByb2Nlc28gcGVyc2lzdGVudGUgZGVsIGJvdDsgbm8gY29udmllcnRlIGEgVmVyY2VsIGVuIHVuIGhvc3QgZGUgYm90IHNpZW1wcmUgYWN0aXZvLgo=
+# TecnoIA
+
+Asistente general con Gemini, interfaz web y bot de Discord. La web se publica en Vercel; el bot se ejecuta como proceso persistente aparte.
+
+## Arrancar el bot de Discord
+
+El hosting puede iniciar `index.js` desde la raíz del repositorio; ese archivo arranca `bot.js`. El bot acepta el token en la variable que ya uses en el panel: `DISCORD_TOKEN`, `BOT_TOKEN` o `TOKEN`.
+
+1. En [Discord Developer Portal](https://discord.com/developers/applications), activa **Message Content Intent** para el bot e invítalo con los permisos de ver canales, leer historial, enviar mensajes y usar comandos de aplicación.
+2. En las variables secretas del hosting, deja el token del bot como `TOKEN` (o `DISCORD_TOKEN` / `BOT_TOKEN`) y añade `GEMINI_API_KEY` para que pueda generar respuestas. `GEMINI_MODEL` es opcional; por defecto `gemini-3.5-flash-lite`.
+3. Mantén `npm install` como instalación. Arranca con `node index.js` o `npm run start:bot`.
+4. Si quieres conservar el canal configurado al reiniciar, monta un disco persistente en `/data` y configura `DATA_DIR=/data`.
+5. Con el bot en línea, un administrador usa `/channel` y elige un canal. El bot responde mensajes nuevos en el canal seleccionado para ese servidor.
+
+No pegues tokens en GitHub ni en archivos del repositorio. `.env.example` solo muestra los nombres; sus valores están vacíos. Si un token quedó expuesto, rótalo en el portal correspondiente.
+
+## Web
+
+La interfaz está en `public/` y la API en `api/chat.js`. En Vercel configura `GEMINI_API_KEY` como variable sensible del servidor y redepliega. `DISCORD_TOKEN` configura el proceso persistente del bot; no convierte a Vercel en un host de bot siempre activo.
