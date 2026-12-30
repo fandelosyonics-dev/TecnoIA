@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101428"><title>TecnoIA — asistente inteligente</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="layout">
+    <aside class="sidebar"><div class="brand"><span class="logo">T</span><div><strong>TecnoIA</strong><small>Tu asistente inteligente</small></div></div><div class="side-note">Una idea puede empezar aquí.</div><div class="side-bottom">Hecho para ayudarte ✦</div></aside>
+    <section class="chat" aria-label="Chat con TecnoIA">
+      <header><div class="mobile-brand"><span class="logo">T</span><strong>TecnoIA</strong></div><div class="status"><span></span> Lista para conversar</div><button id="clear" class="clear" type="button" title="Limpiar conversación">Nueva charla</button></header>
+      <div class="messages" id="messages" aria-live="polite"><div class="welcome" id="welcome"><div class="spark">✦</div><h1>Hola, soy TecnoIA</h1><p>¿Qué te gustaría crear, aprender o resolver hoy?</p><div class="suggestions"><button type="button">Dame ideas para un proyecto</button><button type="button">Explícame algo difícil de forma sencilla</button><button type="button">Ayúdame a escribir un mensaje</button></div></div></div>
+      <form id="form" class="composer"><textarea id="input" rows="1" maxlength="4000" placeholder="Escribe tu mensaje..." aria-label="Tu mensaje"></textarea><button id="send" type="submit" aria-label="Enviar mensaje">↑</button><div class="hint">TecnoIA puede equivocarse. Verifica la información importante.</div></form>
+    </section>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>
