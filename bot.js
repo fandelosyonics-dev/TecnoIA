@@ -6,12 +6,14 @@ const {
   PermissionFlagsBits,
   SlashCommandBuilder,
   ChannelType,
-  ActivityType
+  ActivityType,
+  AttachmentBuilder
 } = require('discord.js');
 
 const token = process.env.DISCORD_TOKEN || process.env.BOT_TOKEN || process.env.TOKEN;
 const geminiKey = process.env.GEMINI_API_KEY;
 const model = 'gemini-3.5-flash-lite';
+const imageModel = 'gemini-3.1-flash-lite-image';
 const dataDir = process.env.DATA_DIR || path.join(__dirname, 'data');
 const configPath = path.join(dataDir, 'channel-config.json');
 
@@ -20,7 +22,7 @@ if (!token) {
   process.exit(1);
 }
 
-const command = new SlashCommandBuilder()
+const channelCommand = new SlashCommandBuilder()
   .setName('channel')
   .setDescription('Elige el canal donde TecnoIA responderá en este servidor.')
   .setDefaultMemberPermissions(PermissionFlagsBits.ManageGuild)
@@ -29,6 +31,17 @@ const command = new SlashCommandBuilder()
     .setDescription('Canal de texto para las respuestas de TecnoIA')
     .addChannelTypes(ChannelType.GuildText, ChannelType.GuildAnnouncement)
     .setRequired(true));
+
+const imagineCommand = new SlashCommandBuilder()
+  .setName('imaginar')
+  .setDescription('Genera una imagen a partir de una descripción en español.')
+  .addStringOption(option => option
+    .setName('descripcion')
+    .setDescription('Describe la imagen que quieres crear')
+    .setMaxLength(1000)
+    .setRequired(true));
+
+const commandsToRegister = [channelCommand, imagineCommand];
 
 const client = new Client({
   intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent]
@@ -59,10 +72,12 @@ function persistConfig() {
 }
 
 async function registerCommand(guild) {
-  const commands = await guild.commands.fetch();
-  const existing = commands.find(item => item.name === command.name);
-  if (existing) await existing.edit(command.toJSON());
-  else await guild.commands.create(command.toJSON());
+  const registered = await guild.commands.fetch();
+  for (const command of commandsToRegister) {
+    const existing = registered.find(item => item.name === command.name);
+    if (existing) await existing.edit(command.toJSON());
+    else await guild.commands.create(command.toJSON());
+  }
 }
 
 async function sendLongMessage(channel, text) {
@@ -116,6 +131,39 @@ async function askGemini(question) {
   return uniqueLinks.length ? `${answer}\n\nFuentes:\n${uniqueLinks.join('\n')}` : answer;
 }
 
+async function generateImage(prompt) {
+  if (!geminiKey) throw new Error('Falta la variable secreta GEMINI_API_KEY en el hosting.');
+  const payload = {
+    contents: [{ role: 'user', parts: [{ text: `Crea una imagen basada en esta descripción. Si incluyes texto visible dentro de la imagen, escríbelo en español. Descripción: ${prompt.slice(0, 1000)}` }] }],
+    generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { aspectRatio: '1:1' } }
+  };
+  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(imageModel)}:generateContent`, {
+    method: 'POST',
+    headers: { 'x-goog-api-key': geminiKey, 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload),
+    signal: AbortSignal.timeout(180000)
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    if (response.status === 429) throw new Error('Se agotó la cuota de generación de imágenes de Gemini.');
+    if (response.status === 401 || response.status === 403) throw new Error('La clave GEMINI_API_KEY no tiene permiso para generar imágenes.');
+    if (response.status === 404) throw new Error(`El modelo de imágenes ${imageModel} no está disponible para esta clave.`);
+    throw new Error('Gemini no pudo generar la imagen en este momento.');
+  }
+  const parts = data.candidates?.[0]?.content?.parts || [];
+  const imagePart = parts.find(part => part.inlineData?.data || part.inline_data?.data);
+  const image = imagePart?.inlineData || imagePart?.inline_data;
+  if (!image?.data) {
+    const blockReason = data.promptFeedback?.blockReason;
+    if (blockReason) throw new Error('La solicitud fue bloqueada por las políticas de generación de imágenes. Prueba con otra descripción.');
+    throw new Error('Gemini no devolvió una imagen. Prueba describiéndola de otra manera.');
+  }
+  const mimeType = image.mimeType || image.mime_type || 'image/png';
+  if (!['image/png', 'image/jpeg', 'image/webp'].includes(mimeType)) throw new Error('Gemini devolvió un formato de imagen no compatible.');
+  const extension = mimeType === 'image/jpeg' ? 'jpg' : mimeType === 'image/webp' ? 'webp' : 'png';
+  return new AttachmentBuilder(Buffer.from(image.data, 'base64'), { name: `tecnoia-imagen.${extension}` });
+}
+
 client.once('ready', async () => {
   client.user.setPresence({ status: 'dnd', activities: [{ name: 'TecnoIA', type: ActivityType.Custom, state: 'Observando todo lo que me escribes' }] });
   console.log(`TecnoIA conectada como ${client.user.tag}`);
@@ -131,7 +179,19 @@ client.on('guildCreate', async guild => {
 });
 
 client.on('interactionCreate', async interaction => {
-  if (!interaction.isChatInputCommand() || interaction.commandName !== 'channel') return;
+  if (!interaction.isChatInputCommand()) return;
+  if (interaction.commandName === 'imaginar') {
+    const prompt = interaction.options.getString('descripcion', true).trim();
+    await interaction.deferReply();
+    try {
+      const image = await generateImage(prompt);
+      return interaction.editReply({ content: `Imagen generada a partir de: “${prompt.slice(0, 700)}”`, files: [image] });
+    } catch (error) {
+      console.error('Error generando imagen con /imaginar:', error.message);
+      return interaction.editReply({ content: `No pude crear la imagen: ${error.message}` });
+    }
+  }
+  if (interaction.commandName !== 'channel') return;
   if (!interaction.memberPermissions?.has(PermissionFlagsBits.ManageGuild)) {
     return interaction.reply({ content: 'Solo alguien con permiso Administrar servidor puede cambiar el canal.', ephemeral: true });
   }
